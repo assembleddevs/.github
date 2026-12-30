@@ -23,7 +23,7 @@ Everyone can see every project. Only the team can change it directly, but anyone
 
 ## Projects
 
-- [love-box](https://github.com/assembleddevs/love-box): a 3D printed desk buddy with a little screen. Code coming soon
+First ones coming soon
 
 ## Want in?
 

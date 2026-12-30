@@ -21,10 +21,6 @@ You don't need to be good yet. We're all learning.
 
 Everyone can see every project. Only the team can change it directly, but anyone can suggest a change.
 
-## Projects
-
-First ones coming soon
-
 ## Want in?
 
 We hang out on Discord. Invite link coming soon
